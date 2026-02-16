@@ -1,0 +1,29 @@
+.card {
+  border: 1px solid rgb(122, 120, 120);
+  border-radius: 10px;
+  box-shadow: 5px, 5px, 5px hsla(0, 0%, 0%, 0.1);
+  padding: 20px;
+  margin: 10px;
+  text-align: center;
+  max-width: 250px;
+  display: inline-block;
+}
+
+.card img {
+  width: 70%;
+  height: auto;
+  border-radius: 10%;
+  margin-bottom: 10px;
+  border: 1px solid #b5b5b5;
+}
+
+.card h2{
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: hsl(0, 0%, 20%);
+}
+
+.card p{
+  font-family: Arial, Helvetica, sans-serif;
+  color: hsl(0, 0%, 30%);
+}
